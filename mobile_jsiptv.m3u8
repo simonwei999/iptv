@@ -1,46 +1,56 @@
 #EXTM3U8
-#EXTINF:-1,CCTV4K 16M2160
-http://ott.mobaibox.com/PLTV/3/224/3221228242/index.m3u8
+#EXTINF:-1,CCTV-1 综合
+http://ott.mobaibox.com/PLTV/3/224/3221228732/index.m3u8
+#EXTINF:-1,CCTV-2 财经
+http://ott.mobaibox.com/PLTV/3/224/3221227543/index.m3u8
+#EXTINF:-1,CCTV-3 综艺
+http://ott.mobaibox.com/PLTV/3/224/3221228499/index.m3u8
+#EXTINF:-1,CCTV-4 中文国际
+http://ott.mobaibox.com/PLTV/3/224/3221227549/index.m3u8
+#EXTINF:-1,CCTV-5 体育
+http://ott.mobaibox.com/PLTV/3/224/3221228502/index.m3u8
+#EXTINF:-1,CCTV-5+ 体育赛事
+http://ott.mobaibox.com/PLTV/3/224/3221228176/index.m3u8
+#EXTINF:-1,CCTV-6 电影
+http://ott.mobaibox.com/PLTV/3/224/3221228516/index.m3u8
+#EXTINF:-1,CCTV-7 国防军事
+http://ott.mobaibox.com/PLTV/3/224/3221227642/index.m3u8
+#EXTINF:-1,CCTV-8 电视剧
+http://ott.mobaibox.com/PLTV/3/224/3221228578/index.m3u8
+#EXTINF:-1,CCTV-9 纪录
+http://ott.mobaibox.com/PLTV/3/224/3221227614/index.m3u8
+#EXTINF:-1,CCTV-10 科教
+http://ott.mobaibox.com/PLTV/3/224/3221227620/index.m3u8
+#EXTINF:-1,CCTV-11 戏曲
+http://ott.mobaibox.com/PLTV/3/224/3221227720/index.m3u8
+#EXTINF:-1,CCTV-12 社会与法
+http://ott.mobaibox.com/PLTV/3/224/3221227637/index.m3u8
+#EXTINF:-1,CCTV-13 新闻
+http://ott.mobaibox.com/PLTV/3/224/3221228324/index.m3u8
+#EXTINF:-1,CCTV-14 少儿
+http://ott.mobaibox.com/PLTV/3/224/3221227693/index.m3u8
+#EXTINF:-1,CCTV-15 音乐
+http://ott.mobaibox.com/PLTV/3/224/3221228622/index.m3u8
+#EXTINF:-1,CCTV-16 奥林匹克
+http://ott.mobaibox.com/PLTV/3/224/3221228314/index.m3u8
+#EXTINF:-1,CCTV-17 农业农村
+http://ott.mobaibox.com/PLTV/3/224/3221227592/index.m3u8
 #EXTINF:-1,CCTV16-4K 25M2160
 http://ott.mobaibox.com/PLTV/3/224/3221228168/index.m3u8
-#EXTINF:-1,CCTV1 Max16M1080
-http://ott.mobaibox.com/PLTV/3/224/3221228149/index.m3u8
-#EXTINF:-1,CCTV2 8M1080HEVC
-http://ott.mobaibox.com/PLTV/3/224/3221228300/index.m3u8
-#EXTINF:-1,CCTV3 Max16M1080
-http://ott.mobaibox.com/PLTV/3/224/3221228126/index.m3u8
-#EXTINF:-1,CCTV4 Max16M1080
-http://ott.mobaibox.com/PLTV/3/224/3221228091/index.m3u8
-#EXTINF:-1,CCTV5 Max16M1080
-http://ott.mobaibox.com/PLTV/3/224/3221228179/index.m3u8
-#EXTINF:-1,CCTV5+ Max16M1080
-http://ott.mobaibox.com/PLTV/3/224/3221227502/index.m3u8
-#EXTINF:-1,CCTV6 Max16M1080
-http://ott.mobaibox.com/PLTV/3/224/3221228123/index.m3u8
-#EXTINF:-1,CCTV7 8M1080
-http://ott.mobaibox.com/PLTV/3/224/3221227626/index.m3u8
-#EXTINF:-1,CCTV8 8M1080
-http://ott.mobaibox.com/PLTV/3/224/3221227433/index.m3u8
-#EXTINF:-1,CCTV9 8M1080
-http://ott.mobaibox.com/PLTV/3/224/3221227614/index.m3u8
-#EXTINF:-1,CCTV10 8M1080
-http://ott.mobaibox.com/PLTV/3/224/3221227620/index.m3u8
-#EXTINF:-1,CCTV11 5.5M1080HEVC
-http://ott.mobaibox.com/PLTV/3/224/3221227720/index.m3u8
-#EXTINF:-1,CCTV12 5.5M1080HEVC
-http://ott.mobaibox.com/PLTV/3/224/3221227655/index.m3u8
-#EXTINF:-1,CCTV13 8M1080
-http://ott.mobaibox.com/PLTV/3/224/3221228224/index.m3u8
-#EXTINF:-1,CCTV14 5.5M1080HEVC
-http://ott.mobaibox.com/PLTV/3/224/3221227656/index.m3u8
-#EXTINF:-1,CCTV15 5.5M1080HEVC
-http://ott.mobaibox.com/PLTV/3/224/3221227723/index.m3u8
-#EXTINF:-1,CCTV16 7M1080
-http://ott.mobaibox.com/PLTV/3/224/3221228320/index.m3u8
-#EXTINF:-1,CCTV17 5.5M1080HEVC
-http://ott.mobaibox.com/PLTV/3/224/3221227726/index.m3u8
+#EXTINF:-1,CCTV-4K 超高清
+http://ott.mobaibox.com/PLTV/3/224/3221228472/index.m3u8
+#EXTINF:-1,CCTV4K 16M2160
+http://ott.mobaibox.com/PLTV/3/224/3221228242/index.m3u8
+#EXTINF:-1,CCTV-8K 超高清
+http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
 #EXTINF:-1,CCTV高尔夫网球 8M1080
 http://ott.mobaibox.com/PLTV/3/224/3221228138/index.m3u8
+#EXTINF:-1,CCTV-风云足球
+http://ott.mobaibox.com/PLTV/3/224/3221228668/index.m3u8
+#EXTINF:-1,CCTV-世界地理
+http://ott.mobaibox.com/PLTV/3/224/3221228680/index.m3u8
+#EXTINF:-1,CCTV-央视台球
+http://ott.mobaibox.com/PLTV/3/224/3221228683/index.m3u8
 #EXTINF:-1,凤凰卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
 #EXTINF:-1,东方卫视 8M1080
@@ -85,3 +95,15 @@ http://ott.mobaibox.com/PLTV/3/224/3221228731/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228728/index.m3u8
 #EXTINF:-1,江苏教育1-1
 http://ott.mobaibox.com/PLTV/3/224/3221228613/index.m3u8
+#EXTINF:-1,亚洲新闻
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+#EXTINF:-1,美国之音
+https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+#EXTINF:-1,Wion News
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1,Trace Sports
+https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1,NEWSMAX2
+http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1,Arirang
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
