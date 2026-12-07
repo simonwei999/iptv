@@ -41,6 +41,8 @@ http://ott.mobaibox.com/PLTV/3/224/3221228320/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227726/index.m3u8
 #EXTINF:-1,CCTV高尔夫网球 8M1080
 http://ott.mobaibox.com/PLTV/3/224/3221228138/index.m3u8
+#EXTINF:-1,凤凰卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
 #EXTINF:-1,东方卫视 8M1080
 http://ott.mobaibox.com/PLTV/3/224/3221227208/index.m3u8
 #EXTINF:-1,北京卫视 7.5M1080HEVC
